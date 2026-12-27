@@ -8,7 +8,7 @@
 
 ## التثبيت
 
-1. نزّل [Marsa-Setup.exe](https://github.com/o11134/marsa/releases/latest/download/Marsa-Setup.exe) وشغّله. يعمل على ويندوز 11، وويندوز 10 من إصدار 2004 فأحدث (64 بت)، ولا يحتاج صلاحيات المسؤول.
+1. نزّل [Marsa-Setup.exe](https://github.com/o11134/marsa/raw/files/Marsa-Setup.exe) وشغّله. يعمل على ويندوز 11، وويندوز 10 من إصدار 2004 فأحدث (64 بت)، ولا يحتاج صلاحيات المسؤول.
 2. قد يقول ويندوز في أول مرة إنه لا يعرف الناشر، لأن البرنامج غير موقّع بشهادة تجارية. اضغط «مزيد من المعلومات» ثم «التشغيل على أي حال».
 3. ضع المؤشر على منتصف أعلى الشاشة لتفتح الجزيرة، أو اضغط `Ctrl + Alt + I`.
 
@@ -30,7 +30,7 @@
 
 A small island at the top of the Windows screen for music, widgets, reminders and notifications, AI agents, files, your clipboard, quick controls, calls and games, with an optional taskbar of its own. In Arabic and English.
 
-**Install:** download [Marsa-Setup.exe](https://github.com/o11134/marsa/releases/latest/download/Marsa-Setup.exe) and run it. It needs 64-bit Windows 11, or Windows 10 version 2004 or newer, and no administrator rights. The app is not signed with a commercial certificate, so Windows may warn the first time: choose *More info*, then *Run anyway*. With Smart App Control turned on, Windows does not run it at all.
+**Install:** download [Marsa-Setup.exe](https://github.com/o11134/marsa/raw/files/Marsa-Setup.exe) and run it. It needs 64-bit Windows 11, or Windows 10 version 2004 or newer, and no administrator rights. The app is not signed with a commercial certificate, so Windows may warn the first time: choose *More info*, then *Run anyway*. With Smart App Control turned on, Windows does not run it at all.
 
 **Updates** get ready in the background and are installed when you press Update. If a new version does not run well on your PC, the one before comes back by itself.
 
